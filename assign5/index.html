@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ayan | Saylani Assignment</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: #0a7c3e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* ===== CARD CONTAINER ===== */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            width: 260px;
+            padding: 20px;
+            background-color: white;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+            /* Animation */
+            animation: fadeUp 1s ease forwards;
+            opacity: 0;
+
+            /* Transition */
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .card:nth-child(1) { animation-delay: 0.2s; }
+        .card:nth-child(2) { animation-delay: 0.5s; }
+        .card:nth-child(3) { animation-delay: 0.8s; }
+
+        .card:hover {
+            transform: scale(1.08);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            margin: 15px 0 5px;
+        }
+
+        .card p {
+            color: #555;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .card p:hover {
+            color: #0a7c3e;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* ===== ANIMATION ===== */
+        @keyframes fadeUp {
+            from {
+                transform: translateY(40px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Saylani Web & App Development</h1>
+        <p>Animation & Transition Assignment</p>
+    </header>
+
+    <!-- CARDS -->
+    <div class="container">
+
+        <div class="card">
+            <img src="https://covid19.unitedpeople.global/wp-content/uploads/2020/10/Saylani.jpg" alt="Saylani">
+            <h2>Ayan</h2>
+            <p>Frontend Developer</p>
+        </div>
+
+        <div class="card">
+            <img src="https://covid19.unitedpeople.global/wp-content/uploads/2020/10/Saylani.jpg" alt="Saylani">
+            <h2>Ayan</h2>
+            <p>HTML & CSS Learner</p>
+        </div>
+
+        <div class="card">
+            <img src="https://covid19.unitedpeople.global/wp-content/uploads/2020/10/Saylani.jpg" alt="Saylani">
+            <h2>Ayan</h2>
+            <p>Saylani Student</p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Ayan | Saylani Mass IT Training</p>
+    </footer>
+
+</body>
+</html>
